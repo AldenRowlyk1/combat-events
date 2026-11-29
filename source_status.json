@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-11-28T20:42:26.621657+00:00",
+  "checked_at": "2026-11-29T21:06:44.416868+00:00",
   "sources": [
     {
       "name": "Robot Combat Events",
       "url": "https://www.robotcombatevents.com/events/",
-      "parsed": 11,
+      "parsed": 12,
       "status": "ok",
-      "detail": "HTTP 200; 11 parsed from https://www.robotcombatevents.com/events/"
+      "detail": "HTTP 200; 12 parsed from https://www.robotcombatevents.com/events/"
     },
     {
       "name": "BuildersDB",
       "url": "https://www.buildersdb.com/events?show=all",
-      "parsed": 3,
+      "parsed": 4,
       "status": "ok",
-      "detail": "HTTP 200; 3 parsed from https://www.buildersdb.com/events?show=all"
+      "detail": "HTTP 200; 4 parsed from https://www.buildersdb.com/events?show=all"
     },
     {
       "name": "NHRL",
@@ -35,9 +35,9 @@
     "bad_date": 0,
     "bad_location": 0,
     "unresolved_location": 0,
-    "out_of_radius": 13
+    "out_of_radius": 15
   },
   "eligible": 6,
   "notifications": 0,
-  "geocoded_cities": 29
+  "geocoded_cities": 31
 }
