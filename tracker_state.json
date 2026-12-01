@@ -11,6 +11,10 @@
       "date": "2027-01-02",
       "registration": "Check event page"
     },
+    "1a8596097a8d3dd4": {
+      "date": "2027-01-02",
+      "registration": "Registration open"
+    },
     "228629f611f6c30a": {
       "date": "2026-11-14",
       "registration": "Registration closed"
@@ -223,6 +227,6 @@
       -92.95938
     ]
   },
-  "last_summary": "2026-11-23",
+  "last_summary": "2026-11-30",
   "last_warning": "2026-11-13"
 }
