@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T03:29:26.329111+00:00",
+  "checked_at": "2026-12-02T11:31:12.706964+00:00",
   "sources": [
     {
       "name": "Robot Combat Events",
@@ -38,6 +38,6 @@
     "out_of_radius": 15
   },
   "eligible": 7,
-  "notifications": 1,
+  "notifications": 0,
   "geocoded_cities": 31
 }
