@@ -1,17 +1,5 @@
 [
   {
-    "title": "NHRL Pro World Championship - The Finals",
-    "date": "2026-12-05",
-    "location": "Norwalk, CT",
-    "url": "https://www.nhrl.io/events",
-    "source": "Curated",
-    "classes": "Check NHRL event page",
-    "registration": "Check NHRL event page",
-    "major": true,
-    "distance_miles": 929.3,
-    "event_id": "62ca41b7461dde4b"
-  },
-  {
     "title": "Wreck The Halls",
     "date": "2027-01-02",
     "location": "Charlotte, NC",
@@ -40,12 +28,12 @@
     "date": "2027-01-16",
     "location": "Fort Pierce, FL",
     "url": "https://www.robotcombatevents.com/events/9101",
-    "source": "Curated",
-    "classes": "1 lb Antweight, Plastic Ant, 3 lb Beetleweight",
-    "registration": "Registration opens Dec 12, 2026",
+    "source": "Robot Combat Events",
+    "classes": "1lb, Antweight, 3lb, Beetleweight",
+    "registration": "Registration open",
     "major": false,
     "distance_miles": 128.2,
-    "event_id": "39c015cecb1d05f7"
+    "event_id": "7f991431543d02f4"
   },
   {
     "title": "Valentine's MECH Massacre at the Maker Collective",

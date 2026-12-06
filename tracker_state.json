@@ -32,7 +32,7 @@
     },
     "39c015cecb1d05f7": {
       "date": "2027-01-16",
-      "registration": "Registration opens Dec 12, 2026"
+      "registration": "Registration open"
     },
     "3d9dd7d484e42019": {
       "date": "2026-11-14",
@@ -56,6 +56,10 @@
     "62ca41b7461dde4b": {
       "date": "2026-12-05",
       "registration": "Check NHRL event page"
+    },
+    "7f991431543d02f4": {
+      "date": "2027-01-16",
+      "registration": "Registration open"
     },
     "851a759a338e174f": {
       "date": "2026-11-14",
@@ -138,6 +142,10 @@
       41.26194,
       -95.86083
     ],
+    "doniphan, mo": [
+      36.62089,
+      -90.82346
+    ],
     "fayetteville, ar": [
       36.06258,
       -94.15743
@@ -197,6 +205,10 @@
     "rocklin, ca": [
       38.79073,
       -121.23578
+    ],
+    "roseville, ca": [
+      38.75212,
+      -121.28801
     ],
     "sacramento, ca": [
       38.58157,
