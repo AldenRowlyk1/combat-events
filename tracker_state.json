@@ -11,6 +11,10 @@
       "date": "2027-01-02",
       "registration": "Check event page"
     },
+    "117dfe4e462a9624": {
+      "date": "2027-02-13",
+      "registration": "Registration opens Jan 2, 2027"
+    },
     "1a8596097a8d3dd4": {
       "date": "2027-01-02",
       "registration": "Registration open"
@@ -130,6 +134,10 @@
       39.84753,
       -75.35785
     ],
+    "chicago, il": [
+      41.85003,
+      -87.65005
+    ],
     "colorado springs, co": [
       38.83388,
       -104.82136
@@ -162,6 +170,10 @@
       40.2737,
       -76.88442
     ],
+    "henrico, va": [
+      36.59264,
+      -78.61611
+    ],
     "houston, tx": [
       29.76328,
       -95.36327
@@ -181,6 +193,10 @@
     "north richland hills, tx": [
       32.8343,
       -97.2289
+    ],
+    "orem, ut": [
+      40.2969,
+      -111.69465
     ],
     "pleasant grove, ut": [
       40.36412,
@@ -233,6 +249,10 @@
     "west lafayette, in": [
       40.42587,
       -86.90807
+    ],
+    "wichita, ks": [
+      37.69224,
+      -97.33754
     ],
     "woodbury, mn": [
       44.92386,
