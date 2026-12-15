@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-14T04:05:31.967479+00:00",
+  "checked_at": "2026-12-15T10:30:24.212256+00:00",
   "sources": [
     {
       "name": "Robot Combat Events",
       "url": "https://www.robotcombatevents.com/events/",
-      "parsed": 13,
+      "parsed": 14,
       "status": "ok",
-      "detail": "HTTP 200; 13 parsed from https://www.robotcombatevents.com/events/"
+      "detail": "HTTP 200; 14 parsed from https://www.robotcombatevents.com/events/"
     },
     {
       "name": "BuildersDB",
@@ -35,9 +35,9 @@
     "bad_date": 0,
     "bad_location": 0,
     "unresolved_location": 0,
-    "out_of_radius": 13
+    "out_of_radius": 15
   },
   "eligible": 6,
   "notifications": 0,
-  "geocoded_cities": 37
+  "geocoded_cities": 38
 }
